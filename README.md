@@ -1,4 +1,6 @@
-# wacrm — open-source WhatsApp CRM
+# Dinar WhatsApp CRM
+
+Based on wacrm by ArnasDon, github.com/ArnasDon/wacrm, used under the MIT License.
 
 > Free, MIT-licensed, self-hosted CRM for WhatsApp® — shared inbox,
 > contacts, sales pipelines, broadcasts, and no-code automations on the
